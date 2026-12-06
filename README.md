@@ -65,5 +65,5 @@ I'm an **AI, Computer Vision & Deep Learning Engineer** passionate about designi
 
 <p align="left">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jirachotpi&theme=github_dark" alt="Jirachot's GitHub Stats" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jirachotpi&theme=github_dark" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jirachotpi&theme=github_dark&exclude=GDScript,PHP" alt="Top Languages" height="165" />
 </p>
