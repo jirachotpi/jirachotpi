@@ -3,11 +3,6 @@
 **AI, Computer Vision & Deep Learning Engineer**  
 Specializing in real-time human pose estimation, physics-informed spatiotemporal sequence modeling (`BiGRU` / `BiLSTM`), and multimodal vision-language search (`CLIP`) — with end-to-end backend and web engineering skills to deploy research models into production.
 
-[![Email](https://img.shields.io/badge/Email-jirachot.pim%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jirachot.pim@gmail.com)
-[![Flagship Live Demo](https://img.shields.io/badge/Live_Demo-CCTV_Fight_Detection_SOC-10B981?style=flat-square&logo=vercel&logoColor=white)](https://fight-detection-dashboard.vercel.app/)
-
----
-
 ### 🛠️ Tech Stack
 
 - **AI / ML & Computer Vision**  
@@ -31,15 +26,3 @@ Specializing in real-time human pose estimation, physics-informed spatiotemporal
   ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
   ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
   ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-### 🚀 Selected Projects
-
-| Project | Focus & Highlights | Links |
-| :--- | :--- | :---: |
-| **CCTV Fight Detection — ML Pipeline** | `YOLO11-Pose` + `ByteTrack` + 9 physics kinematics + `2-Layer BiGRU` (`97.35% Acc`, `0.9805 AUC`, `1.5 ms` GPU) | [Repo](https://github.com/jirachotpi/fight-detection-ml-pipeline) |
-| **CCTV Fight Detection — Edge-Cloud SOC** | Hybrid Edge-Cloud surveillance platform with `Multimodal CLIP` video search, `FastAPI`, `Redis` & `Next.js 16` | [Repo](https://github.com/jirachotpi/fight-detection-dashboard)&nbsp;·&nbsp;[Demo](https://fight-detection-dashboard.vercel.app/) |
-| **AI Sitting Posture & Ergonomics** | Real-time side-view `YOLO11-Pose` & `MediaPipe` ergonomic analyzer for Text Neck and Hunchback alerting | [Repo](https://github.com/jirachotpi/Postureproject_KKBS) |
-| **AI Driver Drowsiness Detection** | Real-time computer vision driver fatigue monitoring system integrated with Python backend & React web UI | [Repo](https://github.com/jirachotpi/SE4AI_drowsiness-project)&nbsp;·&nbsp;[Demo](https://ai-drowsiness-project.vercel.app) |
