@@ -1,7 +1,7 @@
 ## Hi, I'm Jirachot Pimpalia 👋
 
-**AI, Computer Vision & Deep Learning Engineer**  
-Specializing in real-time human pose estimation, physics-informed spatiotemporal sequence modeling (`BiGRU` / `BiLSTM`), and multimodal vision-language search (`CLIP`) — with end-to-end backend and web engineering skills to deploy research models into production.
+**AI / Machine Learning & Computer Vision Engineer**  
+Specializing in deep learning for real-time human pose estimation, physics-informed spatiotemporal sequence modeling (`BiGRU` / `BiLSTM`), and multimodal vision-language search (`CLIP`) — with end-to-end backend and web engineering skills to deploy research models into production.
 
 ### 🛠️ Tech Stack
 
